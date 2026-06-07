@@ -101,16 +101,16 @@ def _REQUESTS_SU(*args, **kwargs):
 def _PROCESS_DATA(*args, **kwargs):
     HOST, MINNUM, MAXNUM = args
 
-    ZERO = True if MINNUM.startswith("0") is False else False
+    ZERO = True if MINNUM.startswith("0") == False else False
 
     _A = PROCESS_SIZE = FIND = int()
     _R = True
 
     for PASSWIRD in range(int(MINNUM),int(MAXNUM)):
-        PASSWIRD = PASSWIRD if ZERO is True else f"0{PASSWIRD}"
+        PASSWIRD = PASSWIRD if ZERO == True else f"0{PASSWIRD}"
         DATA = _REQUESTS_SU(HOST,PASSWIRD)
 
-        if _R is True:
+        if _R == True:
             PROCESS_SIZE = int(DATA.headers['Content-Length'])
             _R = False
 

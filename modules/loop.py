@@ -27,8 +27,8 @@ from find import MAC
 from run import RUN
 
 def CLEAR():
-    if sys.platform.startswith("win") is True:
-        os.system("clr")
+    if sys.platform.startswith("win") == True:
+        os.system("cls")
     else:
         os.system("clear")
 
@@ -108,7 +108,7 @@ class LOOP:
 
             sys.exit(2)
 
-        if self.find is True:
+        if self.find == True:
             asc1 = input(f"{W}[{P} * {W}]{B} IP Address Your Router {adders} {W}[{P}y{W}/{R}n{W}]{N}:").upper()
 
             if asc1 == "N":
@@ -116,15 +116,15 @@ class LOOP:
             else:
                 adders = adders
 
-        if self.find1 is False:
-            if self.find is False:
+        if self.find1 == False:
+            if self.find == False:
                 adders = input(f"{W}[{R} - {W}]{B} Enter Your IP Router{N}: ")
             else:
                 adders = input(f"{W}[{R} - {W}]{B} Enter Your IP Router{N}: ")
 
             # End IP Address
 
-        if self.find is True:
+        if self.find == True:
             asc2 = input(f"{W}[{P} * {W}]{B} MAC Address Your Router {macks} {W}[{P}y{W}/{R}n{W}]{N}:").upper()
 
             if asc2 == "N":
@@ -132,8 +132,8 @@ class LOOP:
             else:
                 macks = macks
 
-        if self.find2 is False:
-            if self.find is False:
+        if self.find2 == False:
+            if self.find == False:
                 macks = input(f"{W}[{R} - {W}]{B} Enter Your MAC Router{N}: ")
             else:
                 macks = input(f"{W}[{R} - {W}]{B} Enter Your MAC Router{N}: ")
@@ -183,23 +183,23 @@ class LOOP:
 
                 _ASC_ = asc()
 
-                if _ASC_.strip() is "1":
+                if _ASC_.strip() == "1":
 
                     self.EX_818()
 
-                elif _ASC_.strip() is "2":
+                elif _ASC_.strip() == "2":
 
                     self.ExploitBox()
 
-                elif _ASC_.strip() is "3":
+                elif _ASC_.strip() == "3":
 
                     self.DDos()
 
-                elif _ASC_.strip() is "4":
+                elif _ASC_.strip() == "4":
 
                     Inf()
 
-                elif _ASC_.strip() is "5":
+                elif _ASC_.strip() == "5":
                     ASCY = input("[ {R}!{N} ] Are you sure For Remove MikrotikSploit and UPDATE [Y/N]: ")
 
                     if ASCY.upper()[0] == "Y":
@@ -213,7 +213,7 @@ class LOOP:
 
                     else:pass
                 
-                elif _ASC_.strip() is "6":
+                elif _ASC_.strip() == "6":
                     exit()
 
         except KeyboardInterrupt:
