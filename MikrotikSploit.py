@@ -32,7 +32,7 @@ class MIK(object):
 if __name__ == '__main__':
 
     try:
-        _FIND_ = os.listdir("..")
+        _FIND_ = os.listdir(".")
         if "logs" not in _FIND_: os.system("mkdir logs")
 
     except OSError:
